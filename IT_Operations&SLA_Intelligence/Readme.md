@@ -151,7 +151,7 @@ Dashboard Preview
 
 
 
-!\[IT Operations \& SLA Intelligence Dashboard](Dashboard/dashboard\_preview.png)
+![IT Operations & SLA Intelligence Dashboard](Images/IT_Operations_Dashboard.png)
 
 
 
