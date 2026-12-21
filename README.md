@@ -8,7 +8,7 @@ A Tableau project analyzing IT service desk tickets, SLA compliance, team perfor
 - `IT_Operations&SLA_Intelligence/Project Requirement.md` — project requirements
 
 ## Tools
-MySQL, SQL, CSV, Tableau Public
+MySQL(SQL), CSV, Tableau Public
 
 ## Dashboard
 Add your Tableau Public link here.
