@@ -93,7 +93,7 @@ This dashboard helps organizations:
 
 ## Dashboard Preview
 
-[View the dashboard image](IT_Operations%26SLA_Intelligence/Images/IT_Operations_Dashboard.png)
+![IT Operations & SLA Intelligence Dashboard](Images/IT_Operations_Dashboard.png)
 
 ## Tableau Public Dashboard
 
